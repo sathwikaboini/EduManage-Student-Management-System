@@ -1,16 +1,36 @@
-# React + Vite
+# EduManage – Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack web application developed to manage student academic and administrative activities.
 
-Currently, two official plugins are available:
+## Technologies Used
+- React.js
+- Node.js
+- Express.js
+- MongoDB Atlas
+- JavaScript
+- HTML and CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Admin Registration and Login
+- Interactive Dashboard
+- Student Management – Add, View, Edit, Delete
+- Teacher Management
+- Course Management
+- Attendance Management
+- Results Management
+- Automatic Grade Calculation
 
-## React Compiler
+## Project Description
+EduManage helps administrators manage student records, teacher information, courses, attendance, and examination results through a user-friendly web interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation
+1. Clone this repository.
+2. Install dependencies in the frontend and backend folders using `npm install`.
+3. Configure the required environment variables in a `.env` file.
+4. Start the backend and frontend servers.
 
-## Expanding the Oxlint configuration
+## Author
+Sathwika Boini
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## GitHub Repository
+https://github.com/sathwikaboini/EduManage-Student-Management-System
